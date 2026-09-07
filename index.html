@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy - Sacred Geometry Visualizer for Android</title>
-  <meta name="description" content="Privacy Policy for the Android version of Sacred Geometry Visualizer covering Google AdMob, Firebase Analytics, microphone usage, and user choices." />
+  <meta name="description" content="Privacy Policy for the Android version of Sacred Geometry Visualizer covering Unity LevelPlay/ironSource, Google AdMob, Unity Ads, Firebase Analytics, microphone usage, and user choices." />
   <style>
     body {
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -53,32 +53,38 @@
   </p>
 
   <h1>Privacy Policy</h1>
-  <p><strong>Effective date:</strong> December 30, 2024</p>
-  <p>Welcome to <strong>Sacred Geometry Visualizer</strong> ("we," "us," "the app"), developed by Qualhalla. We're committed to transparency about data practices in our Android app.</p>
+  <p><strong>Effective date:</strong> September 7, 2026</p>
+  <p>This policy applies to the <strong>Android</strong> version of Sacred Geometry Visualizer, developed by Qualhalla ("we," "us"). Qualhalla is the controller for the app-related processing described below. You can contact us at <a href="mailto:jon.eman184@gmail.com">jon.eman184@gmail.com</a>.</p>
   <hr />
 
   <h2>1) What data we collect</h2>
-  <p>We do not maintain user accounts or collect personal information on our own servers. The app uses third-party SDKs that may collect certain data automatically for ads and analytics:</p>
+  <p>We do not maintain user accounts or operate our own data-collection server. The Android app uses third-party services that may process the following data:</p>
 
-  <h3>Advertising (Google AdMob)</h3>
+  <h3>Advertising (Unity LevelPlay, ironSource, Google AdMob, and Unity Ads)</h3>
   <ul>
-    <li><strong>Approximate location</strong> (country/region/city level; not precise GPS)</li>
-    <li><strong>Identifiers</strong> (e.g., Android Advertising ID)</li>
+    <li><strong>Approximate location</strong> derived from network information (not precise GPS)</li>
+    <li><strong>Identifiers</strong>, which may include the Android Advertising ID where available and permitted</li>
     <li><strong>App activity/usage</strong> (interactions with ads, engagement/performance signals)</li>
     <li><strong>Device information/diagnostics</strong> (to measure performance and prevent fraud)</li>
+    <li><strong>Consent and privacy signals</strong> used to honor your choices</li>
   </ul>
+  <p>Unity LevelPlay is the app's advertising mediation platform. The LevelPlay/ironSource network, Google AdMob, and Unity Ads are configured as advertising sources through LevelPlay. The app does not create or send its own persistent LevelPlay user ID. Which source serves an ad depends on mediation and bidding availability. Depending on your choices and the capabilities of the selected source, you may receive personalized, non-personalized, or limited ads.</p>
 
   <h3>Analytics (Firebase / Google Analytics for Firebase)</h3>
   <ul>
     <li><strong>Approximate location</strong> (city/region derived from IP at collection time; GA4 does not store raw IP)</li>
-    <li><strong>Identifiers</strong> (Firebase app-instance ID; Android Advertising ID if enabled)</li>
+    <li><strong>Identifiers</strong> (a Firebase app-instance ID; Advertising ID collection is disabled for Analytics)</li>
     <li><strong>App interactions/usage</strong> (feature use, screens/events such as pattern selection and settings changes)</li>
   </ul>
+  <p>Analytics collection is disabled by default and is enabled only when the consent state returned by Google's consent platform permits it. The core visualizer works without Analytics.</p>
+
+  <h3>Consent management (Google User Messaging Platform)</h3>
+  <p>Google's User Messaging Platform (UMP) determines whether a privacy message is required, displays that message, and stores consent signals so Google, Unity LevelPlay, and participating ad partners can honor your choices.</p>
 
   <h3>In-App Purchases (Google Play Billing)</h3>
   <p>Purchases are processed entirely by Google Play. We do not receive or store payment details such as credit card numbers. We only receive confirmation of purchase status to unlock premium features.</p>
 
-  <p>Data handled by these SDKs is encrypted in transit and processed under Google's policies. We do not combine this data with other datasets to identify you.</p>
+  <p>We do not combine SDK data with other datasets to identify you.</p>
 
   <h2>2) Microphone access</h2>
   <p>This app requests microphone permission to visualize audio in real-time. <strong>Audio data is processed entirely on your device</strong> and is never recorded, stored, or transmitted to any server. The microphone is used solely to analyze audio frequencies for driving the visual animations.</p>
@@ -91,42 +97,48 @@
     <li><strong>Purchase status</strong> (whether premium features are unlocked)</li>
     <li><strong>Recorded videos</strong> (saved to your device's storage when you use the recording feature)</li>
   </ul>
-  <p>This local data is not transmitted to us or any third party.</p>
+  <p>These settings and media remain on your device. Consent choices are also stored locally, but consent signals may be read by the advertising and analytics services described above.</p>
 
-  <h2>4) How collected data is used</h2>
+  <h2>4) Purposes and legal bases</h2>
   <ul>
-    <li><strong>Advertising:</strong> to show ads, measure performance, limit fraud/abuse, and—if permitted—personalize ads.</li>
-    <li><strong>Analytics:</strong> to understand which features are used, improve the app, and guide product decisions.</li>
+    <li><strong>Advertising:</strong> to fund the free app, deliver and measure ads, and prevent fraud. Where consent is legally required for device storage, personal-data use, or personalized advertising, we rely on your consent.</li>
+    <li><strong>Analytics:</strong> with permission, to understand feature use and improve the app. Where consent applies, the legal basis is consent.</li>
+    <li><strong>Purchases:</strong> to provide and restore Premium features. This processing is necessary to perform the purchase you request.</li>
+    <li><strong>Security and legal compliance:</strong> providers may process limited data to prevent fraud, secure their services, or comply with law under applicable legitimate-interest or legal-obligation grounds.</li>
   </ul>
   <p>We do <strong>not</strong> sell your personal data.</p>
 
   <h2>5) Your choices</h2>
   <ul>
+    <li><strong>Consent choices:</strong> where required, the app presents Google's consent message before requesting ads. Refusing optional purposes does not block the core visualizer.</li>
+    <li><strong>Change or withdraw consent:</strong> open Settings → Privacy → Manage Privacy Choices whenever that control is required for your region. New ad requests and Analytics collection are updated after you save a new choice.</li>
+    <li><strong>Privacy policy:</strong> the Android Settings screen always includes a link back to this policy.</li>
     <li><strong>Advertising ID controls:</strong> You can reset your Android Advertising ID and opt out of ad personalization in your device settings (Settings → Google → Ads).</li>
     <li><strong>Microphone permission:</strong> You can revoke microphone access at any time in your device settings, though this will disable the audio-reactive visualization features.</li>
     <li><strong>Location:</strong> We don't request location permission; approximate location for ads/analytics may be inferred by partners from network signals.</li>
   </ul>
 
   <h2>6) Data sharing</h2>
-  <p>We share data with <strong>Google</strong> (AdMob, Firebase, Play Billing) and their advertising/analytics partners to provide ads, measurement, and analytics. We do not share data with other third parties for marketing purposes.</p>
+  <p>Data may be shared with <strong>Unity</strong> (LevelPlay/ironSource and Unity Ads), <strong>Google</strong> (UMP, AdMob, Firebase, and Play Billing), and the additional ad partners identified in the consent message. The Android app includes LevelPlay integrations for the ironSource network, Google AdMob, and Unity Ads. The advertising source selected for a particular ad request, and that source's participating demand partners, may receive data as described in this policy and the consent message. We do not share data with unrelated third parties for our own direct marketing.</p>
 
   <h2>7) Cookies and local storage</h2>
   <p>Ad SDKs may use cookies or similar technologies to deliver and measure ads. App settings you change are stored locally on your device and are not sent to us.</p>
 
   <h2>8) Data retention &amp; international transfers</h2>
-  <p>We do not store personal data on our own servers. Data collected by Google and its partners is retained and processed according to their policies and may be processed on servers outside your country.</p>
+  <p>We do not store personal data on our own servers. Unity, Google, and participating ad partners retain data according to their own policies and settings. They may process data outside your country and use legally recognized transfer safeguards where required. Use the links below or contact us for more information.</p>
 
   <h2>9) Children</h2>
   <p>This app is <strong>not directed to children under 13</strong> and contains advertising. Parents/guardians should supervise use by minors.</p>
 
   <h2>10) Your rights</h2>
-  <p>Depending on your region, you may have rights to access, delete, or limit processing of your data. Because we don't maintain accounts or store personal data ourselves, requests related to ad/analytics data are generally handled via device controls and Google's mechanisms. You can also contact us and we'll assist where possible.</p>
+  <p>Depending on your location, you may have rights to access, correct, erase, restrict, or object to processing; receive portable data; and withdraw consent without affecting processing that was lawful before withdrawal. You may also lodge a complaint with your local data-protection authority. Because we have no accounts or first-party server database, we may need device or service information to help route a request to the relevant provider. Contact us and we will assist where reasonably possible.</p>
 
   <h2>11) Third-party policies</h2>
   <ul>
     <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
     <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Policies</a></li>
     <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a></li>
+    <li><a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a></li>
     <li><a href="https://play.google.com/about/privacy-security-deception/" target="_blank" rel="noopener">Google Play Privacy Guidelines</a></li>
   </ul>
 
